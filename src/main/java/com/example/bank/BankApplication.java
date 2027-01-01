@@ -50,7 +50,7 @@ import java.util.function.Supplier;
  * NovaBank: one file with the Spring Boot backend, SQLite storage, and the HTML/CSS/JS frontend.
  *
  * Run locally:
- *   NOVABANK_SECRET="a-long-random-string-of-32-plus-characters" jbang BankApplication.java
+ *   NOVABANK_SECRET="a-long-random-string-of-32-plus-characters" jbang src/main/java/com/example/bank/BankApplication.java
  * Then open: http://localhost:8080
  *
  * Environment variables:
